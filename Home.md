@@ -2,4 +2,6 @@ Welcome to the Cryptech wiki!
 
 Financial technology that provides services for all forms of banking transactions as well as digital finance and digital currency.
 
-Step 1: go to 
+Step 1: go to [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) Sign up and create your new account.
+Step 2 : 
+         
