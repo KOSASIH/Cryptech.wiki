@@ -6,5 +6,5 @@ Step 1: go to [here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+lo
 
 Step 2 : Go to this [Page](https://github.com/KOSASIH/Cryptech) and fork the repository
 
-Step 3 : 
+Step 3 : Go to your Project Page and start creating your project.
          
